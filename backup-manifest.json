@@ -1,0 +1,357 @@
+{
+  "backup_time": "2026-05-17T20:35:50.385102",
+  "total_skills": 100,
+  "success_count": 58,
+  "error_count": 0,
+  "total_size_kb": 4042.7041015625,
+  "results": [
+    {
+      "name": "claude-code-executor",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 4.03125
+    },
+    {
+      "name": "workflow-automator",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 1.7607421875
+    },
+    {
+      "name": "web-access",
+      "status": "success",
+      "files_count": 6,
+      "size_kb": 27.697265625
+    },
+    {
+      "name": "stock-analysis",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 3.138671875
+    },
+    {
+      "name": "skill-leader",
+      "status": "success",
+      "files_count": 9,
+      "size_kb": 54.9638671875
+    },
+    {
+      "name": "theme-factory",
+      "status": "success",
+      "files_count": 12,
+      "size_kb": 19.33203125
+    },
+    {
+      "name": "ai-daily-news",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 2.494140625
+    },
+    {
+      "name": "baoyu-xhs-images",
+      "status": "success",
+      "files_count": 21,
+      "size_kb": 80.50390625
+    },
+    {
+      "name": "pm-competitor-deconstructor",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 10.7197265625
+    },
+    {
+      "name": "remotion-video",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 41.087890625
+    },
+    {
+      "name": "ffmpeg-usage",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 13.0087890625
+    },
+    {
+      "name": "baoyu-infographic",
+      "status": "success",
+      "files_count": 41,
+      "size_kb": 54.90234375
+    },
+    {
+      "name": "doc-coauthoring",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 15.4443359375
+    },
+    {
+      "name": "blog-post-writer",
+      "status": "success",
+      "files_count": 2,
+      "size_kb": 8.0986328125
+    },
+    {
+      "name": "imagemagick-conversion",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 7.333984375
+    },
+    {
+      "name": "baoyu-cover-image",
+      "status": "success",
+      "files_count": 31,
+      "size_kb": 82.6162109375
+    },
+    {
+      "name": "pm-postmortem-writer",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 12.130859375
+    },
+    {
+      "name": "baoyu-post-to-wechat",
+      "status": "success",
+      "files_count": 4,
+      "size_kb": 23.3837890625
+    },
+    {
+      "name": "xlsx",
+      "status": "success",
+      "files_count": 15,
+      "size_kb": 113.427734375
+    },
+    {
+      "name": "baoyu-danger-gemini-web",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 7.30859375
+    },
+    {
+      "name": "pdf",
+      "status": "success",
+      "files_count": 12,
+      "size_kb": 51.5908203125
+    },
+    {
+      "name": "algorithmic-art",
+      "status": "success",
+      "files_count": 2,
+      "size_kb": 30.396484375
+    },
+    {
+      "name": "darwin-skill",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 14.4306640625
+    },
+    {
+      "name": "niuma-help",
+      "status": "success",
+      "files_count": 9,
+      "size_kb": 59.5498046875
+    },
+    {
+      "name": "pm-prd-writer",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 10.6376953125
+    },
+    {
+      "name": "deep-review",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 1.66796875
+    },
+    {
+      "name": "baoyu-format-markdown",
+      "status": "success",
+      "files_count": 3,
+      "size_kb": 42.8134765625
+    },
+    {
+      "name": "claude-skills-zh-cn",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 4.70703125
+    },
+    {
+      "name": "gemini-image",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 1.2060546875
+    },
+    {
+      "name": "internal-comms",
+      "status": "success",
+      "files_count": 6,
+      "size_kb": 21.8798828125
+    },
+    {
+      "name": "baoyu-danger-x-to-markdown",
+      "status": "success",
+      "files_count": 2,
+      "size_kb": 10.9931640625
+    },
+    {
+      "name": "baoyu-compress-image",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 4.4794921875
+    },
+    {
+      "name": "skill-creator",
+      "status": "success",
+      "files_count": 7,
+      "size_kb": 51.4931640625
+    },
+    {
+      "name": "canvas-design",
+      "status": "success",
+      "files_count": 29,
+      "size_kb": 138.5849609375
+    },
+    {
+      "name": "baoyu-comic",
+      "status": "success",
+      "files_count": 33,
+      "size_kb": 105.10546875
+    },
+    {
+      "name": "pptx",
+      "status": "success",
+      "files_count": 20,
+      "size_kb": 149.4443359375
+    },
+    {
+      "name": "feishu-doc-reader",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 7.8701171875
+    },
+    {
+      "name": "daily-review",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 2.0244140625
+    },
+    {
+      "name": "baoyu-post-to-x",
+      "status": "success",
+      "files_count": 4,
+      "size_kb": 16.2294921875
+    },
+    {
+      "name": "data-analysis",
+      "status": "success",
+      "files_count": 4,
+      "size_kb": 32.0546875
+    },
+    {
+      "name": "pm-analytics",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 18.052734375
+    },
+    {
+      "name": "slack-gif-creator",
+      "status": "success",
+      "files_count": 7,
+      "size_kb": 42.6845703125
+    },
+    {
+      "name": "project-init",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 1.783203125
+    },
+    {
+      "name": "deepl",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 2.1259765625
+    },
+    {
+      "name": "webapp-testing",
+      "status": "success",
+      "files_count": 6,
+      "size_kb": 21.880859375
+    },
+    {
+      "name": "baoyu-image-gen",
+      "status": "success",
+      "files_count": 2,
+      "size_kb": 9.638671875
+    },
+    {
+      "name": "baoyu-slide-deck",
+      "status": "success",
+      "files_count": 30,
+      "size_kb": 111.5712890625
+    },
+    {
+      "name": "baoyu-markdown-to-html",
+      "status": "success",
+      "files_count": 3,
+      "size_kb": 58.28125
+    },
+    {
+      "name": "frontend-design",
+      "status": "success",
+      "files_count": 2,
+      "size_kb": 14.271484375
+    },
+    {
+      "name": "baoyu-article-illustrator",
+      "status": "success",
+      "files_count": 29,
+      "size_kb": 76.7060546875
+    },
+    {
+      "name": "ppocrv5",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 5.6865234375
+    },
+    {
+      "name": "nuwa-skill",
+      "status": "success",
+      "files_count": 122,
+      "size_kb": 2046.2294921875
+    },
+    {
+      "name": "mcp-builder",
+      "status": "success",
+      "files_count": 9,
+      "size_kb": 117.748046875
+    },
+    {
+      "name": "brand-guidelines",
+      "status": "success",
+      "files_count": 2,
+      "size_kb": 13.2734375
+    },
+    {
+      "name": "docx",
+      "status": "success",
+      "files_count": 17,
+      "size_kb": 127.7265625
+    },
+    {
+      "name": "baoyu-url-to-markdown",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 5.673828125
+    },
+    {
+      "name": "long-term-plan",
+      "status": "success",
+      "files_count": 1,
+      "size_kb": 3.5478515625
+    },
+    {
+      "name": "web-artifacts-builder",
+      "status": "success",
+      "files_count": 4,
+      "size_kb": 25.2783203125
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "description": "Skill Leader 使用经验固化记录",
+  "created_at": "2026-05-17",
+  "last_updated": "2026-05-17",
+  "records": [
+    {
+      "skill_name": "pdf",
+      "issue_type": "optimization",
+      "description": "PDF保留格式翻译需求",
+      "solution": "集成 PDFMathTranslate 能力，支持保留排版和数学公式翻译",
+      "example": "翻译PDF文件并保留原始格式",
+      "learned_at": "2026-05-17",
+      "learned_from": "GitHub-PDFMathTranslate",
+      "frequency": 1,
+      "effectiveness": "high",
+      "source": "https://github.com/Byaidu/PDFMathTranslate"
+    },
+    {
+      "skill_name": "skill-leader",
+      "issue_type": "bug",
+      "description": "日志无法写入",
+      "solution": "路径错误：使用了 ~/.agents/skills/skill-leader/ 而实际路径是 ~/.newmax/skills/skill-leader/",
+      "example": "所有文件路径都需要使用 ~/.newmax/skills/skill-leader/",
+      "learned_at": "2026-05-17",
+      "learned_from": "task-1779008274255-zbqxrx",
+      "frequency": 1,
+      "effectiveness": "high"
+    },
+    {
+      "skill_name": "skill-leader",
+      "issue_type": "optimization",
+      "description": "GitHub路径依赖问题",
+      "solution": "移除所有本地目录扫描，改为依赖系统 <available_skills> 列表",
+      "example": "使用系统提供的技能列表，而非自己遍历目录",
+      "learned_at": "2026-05-17",
+      "learned_from": "user-feedback",
+      "frequency": 1,
+      "effectiveness": "high"
+    },
+    {
+      "skill_name": "skill-leader",
+      "issue_type": "optimization",
+      "description": "XML标签格式更稳定",
+      "solution": "采用 <description>、<trigger_conditions>、<instructions> 等 XML 标签，提高复杂上下文下的稳定性",
+      "example": "使用 XML 标签而非纯 Markdown",
+      "learned_at": "2026-05-17",
+      "learned_from": "user-feedback",
+      "frequency": 1,
+      "effectiveness": "high"
+    }
+  ]
+}
