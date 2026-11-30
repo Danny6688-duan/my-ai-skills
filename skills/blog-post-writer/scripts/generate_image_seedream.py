@@ -1,3 +1,4 @@
+import os
 import requests
 import json
 
@@ -11,7 +12,7 @@ def generate_image(prompt):
     返回:
         图片URL链接（字符串），失败返回None
     """
-    api_key = "sk-uKUF3ThAesY2tdtk68B0E460C0494e2f83F126F3D7BaF0A8"
+    api_key = os.environ["SEEDREAM_API_KEY"]
     url = "https://api.gptnb.ai/v1/images/generations"
 
     headers = {
